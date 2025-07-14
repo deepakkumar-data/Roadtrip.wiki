@@ -2,7 +2,7 @@
 
 *For a family or group camping trip at Dollar Lake Provincial Park, Halifax, NS – July 2025*
 
-This checklist includes camping gear, clothing, cooking supplies, and essentials for a comfortable stay. Items are grouped by category with a shopping list by store.
+This checklist includes camping gear, clothing, cooking supplies, a complete meal plan, and essentials for a comfortable stay. Items are grouped by category with a shopping list by store.
 
 ---
 
@@ -11,7 +11,7 @@ This checklist includes camping gear, clothing, cooking supplies, and essentials
 - Tent: Waterproof with stakes and rainfly  
 - Air mattress & pump: Battery/manual pump, check compatibility  
 - Pillow(s): One per person  
-- Sleeping bags: For 10–15°C night temperatures  
+- Sleeping bags: For 10–15 °C night temperatures  
 - Camping chairs: One per person  
 - Camping lantern: Bring batteries/fuel  
 - Torch/flashlight: Plus extra batteries  
@@ -21,13 +21,11 @@ This checklist includes camping gear, clothing, cooking supplies, and essentials
 - Coleman propane fuel: Enough for full stay  
 - Lighter/matches: Preferably waterproof  
 - Fire starter: e.g. fire logs (Canadian Tire)  
-- BBQ sticks & stand: For roasting marshmallows or veggies  
+- BBQ sticks & stand: For roasting  
 - Cooler with ice packs: No park refrigeration  
-- Portable table *(optional)*: If no picnic table at campsite  
-- Multi-tool/knife: General use (cutting, opening, repairs)  
-- Rope/string: For clothesline or securing gear  
-
-[🔝 Back to Top](#dollar-lake-camping-checklist)
+- Portable table *(optional)*: If no picnic table  
+- Multi-tool/knife: General use  
+- Rope/string: For clothesline or tying gear  
 
 ---
 
@@ -40,7 +38,7 @@ This checklist includes camping gear, clothing, cooking supplies, and essentials
 - Cap/hat: Sun protection  
 - Sunglasses: UV protection  
 - Comfortable shoes: Hiking or trail  
-- Sandals/flip-flops: For beach or showers  
+- Sandals/flip-flops: Beach/showers  
 - Quick-dry towels  
 - Polythene covers: For dirty laundry  
 - Umbrella or poncho  
@@ -49,15 +47,13 @@ This checklist includes camping gear, clothing, cooking supplies, and essentials
 - Mosquito repellent: DEET/citronella-based  
 - First-aid kit/meds: Bandages, pain relief, antihistamines, personal prescriptions  
 
-[🔝 Back to Top](#dollar-lake-camping-checklist)
-
 ---
 
 ## 🍳 Cooking & Food Supplies
 
 - Tea vessel, tea powder, strainer  
-- Dosa pan + *karandi* (flat spatula)  
-- Kadai with lid + *karandi* (deep ladle)  
+- Dosa pan + karandi (spatula)  
+- Kadai with lid + karandi  
 - Pressure cooker  
 - Rice  
 - Chili powder, garam masala  
@@ -85,8 +81,6 @@ This checklist includes camping gear, clothing, cooking supplies, and essentials
 - Reusable water bottles  
 - Water cases *(Costco)*  
 
-[🔝 Back to Top](#dollar-lake-camping-checklist)
-
 ---
 
 ## 🧼 Kitchen & Cleanup
@@ -96,11 +90,9 @@ This checklist includes camping gear, clothing, cooking supplies, and essentials
 - Tea/water cups *(Dollarama/Giant Tiger)*  
 - Garbage bags: 4 per family  
 - Scrubber + Vim liquid: Dishwashing  
-- Bucket & mug: For washing dishes or laundry  
+- Bucket & mug: Dish or cloth washing  
 - Dish towels  
 - Ziploc bags / Aluminum foil  
-
-[🔝 Back to Top](#dollar-lake-camping-checklist)
 
 ---
 
@@ -111,18 +103,58 @@ This checklist includes camping gear, clothing, cooking supplies, and essentials
 - Phone charger  
 - Power bank  
 - Portable speaker *(optional)*  
-- Games/activities: Cards, frisbee, board games  
-- Map of Dollar Lake Park *(download or get at entrance — helpful if no cell signal)*  
+- Games/activities: Cards, frisbee  
+- Map of Dollar Lake Park *(download or get at entrance)*  
 - Campsite reservation confirmation  
-- ID + cash/credit card (for emergencies or park fees)  
+- ID + cash/credit card  
 
-[🔝 Back to Top](#dollar-lake-camping-checklist)
+---
+
+## 🍽️ Meal Plan
+
+### Friday Evening
+- Tea  
+- BBQ: Chicken, Paneer, Pineapple  
+- Marshmallows with crackers and chocolate spread  
+
+### Saturday Morning – Breakfast
+- Cheese Croissants  
+- Bread with avocado spread  
+- Banana  
+
+### Saturday Lunch
+- Chicken Biryani  
+- Variety rice (e.g., Paruppu Sadham)  
+- Curd  
+
+### Saturday Evening
+- Tea  
+- Naan / Chapathi  
+- Paneer Butter Masala  
+- Chicken Masala  
+- Prawn Masala  
+
+### Saturday Night
+- BBQ: Chicken, Paneer, Pineapple  
+- Marshmallows with crackers and chocolate spread  
+
+### Sunday Morning – Breakfast
+- Cheese Croissants  
+- Bread with avocado spread  
+- Banana  
+- Noodles  
+
+### Snacks (All Days)
+- Chips  
+- Fruits  
+- Juice  
+- Popcorn  
 
 ---
 
 ## 🛒 Shopping List by Store
 
-_Quantities will vary by group size and number of days._
+_Quantities may vary by group size and trip length._
 
 ### Costco
 - Paper plates  
@@ -158,21 +190,17 @@ _Quantities will vary by group size and number of days._
 - Cooking oil  
 - Paneer  
 
-[🔝 Back to Top](#dollar-lake-camping-checklist)
-
 ---
 
 ## 🔎 Tips for Camping
 
-- **Weather**: Day: 20–25°C | Night: 10–15°C. Rain is common — ensure your tent is sealed and gear is waterproof.  
-- **Campsite**: Check whether your site includes a fire pit or picnic table in advance.  
-- **Food Safety**: Use coolers and store food securely to avoid attracting wildlife (especially raccoons).  
-- **Activities**: Swimming, kayaking, and fishing available — consider renting water gear.  
-- **Rules**: Follow park fire bans, pet rules, and quiet hours (11 PM–7 AM).  
-- **Waste**: Use designated disposal areas. Bring extra garbage bags for your site.  
+- **Weather**: Day: 20–25°C | Night: 10–15°C. Rain is possible — use waterproof tent, seal seams.  
+- **Campsite**: Check for fire pit/picnic table. Bring a table if not available.  
+- **Food Safety**: Use coolers; wildlife (raccoons) are active.  
+- **Activities**: Swimming, kayaking, fishing — consider renting water gear.  
+- **Rules**: Follow fire bans and quiet hours (11 PM–7 AM).  
+- **Waste**: Use disposal stations, bring garbage bags.  
 - **Safety**: Review fire restrictions and propane use rules on the park website before departure.  
-
-[🔝 Back to Top](#dollar-lake-camping-checklist)
 
 ---
 
@@ -181,5 +209,3 @@ _Quantities will vary by group size and number of days._
 - Adjust items and food based on group size, trip length, and dietary needs (vegetarian, allergies, etc.)  
 - Confirm product and store availability in Halifax before shopping  
 - Check the [Dollar Lake Provincial Park](https://parks.novascotia.ca/park/dollar-lake) website for updates, alerts, and seasonal changes  
-
-[🔝 Back to Top](#dollar-lake-camping-checklist)
