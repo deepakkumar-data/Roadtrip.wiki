@@ -1,68 +1,39 @@
-# Diet Plan for Deepak Kumar (Low-FODMAP Gut-Safe V2 – Nov 30, 2025)
+# Diet-plan
 
-**Revision**: +Fiber ramp, workout sync, Nov 30 stats tweak. Consult doctor. 2100-2200 kcal for 0.5-1 kg/week loss.
+**Deepak Kumar's Low-FODMAP Indian-Inspired Diet Plan**  
+*Updated: December 15, 2025*  
+*Target: 2100-2200 kcal/day (400-500 kcal deficit) | Focus: Gut-safe, sustainable fat loss*
 
-## Stats & Goal
-- Current: 81.45 kg (BMI 26.9, BF 21.2%, Muscle 61.01 kg, BMR 1739 kcal)  
-- Target: 73-75 kg (BF 14-16%) | Deficit: 400-500 kcal (TDEE ~2600)
+Great job tracking stats—your BMR (1739 kcal) + activity supports this calorie range for steady progress without muscle loss. This plan is low-FODMAP (Monash-guided), Indian-inspired, using safe veggies (lauki, bhindi, parwal), lactose-free options, and hemorrhoid-friendly fiber ramp-up.
 
-## Macros
-| Calories | Protein | Carbs | Fat | Fiber | Water |
-|----------|---------|-------|-----|-------|-------|
-| 2100-2200 | 150-170g | 250-275g | 60-70g | 25-30g | 3.5-4L |
+**Macros Guideline** (adjust via Cronometer): ~150-180g protein, 200-250g carbs, 60-70g fat. Prioritize protein for muscle preservation.
 
-## Meal Plan (7-Day Cycle)
-### Morning (~400 kcal)
-- 40g oats + 1 scoop Diesel + 100g strawberries + 1 tsp chia (soaked)  
-- *Prep*: Smoothie bowl | *Fiber*: 6g  
+## Daily Meal Structure (2100-2200 kcal example)
 
-### Mid-Morning (~240 kcal)
-- 150g lactose-free curd + 10g peanuts + ½ unripe banana  
-- *Portable* | *Fiber*: 3g  
+| Meal              | Foods & Portions                                      | Approx. kcal | Notes & Low-FODMAP Tips                          |
+|-------------------|-------------------------------------------------------|--------------|-------------------------------------------------|
+| **Breakfast**     | Overnight oats (40g oats) + lactose-free protein shake (1 scoop) + blueberries (100g) + chia seeds (1 tbsp) | 500         | Soak oats overnight for easier digestion. Berries low-FODMAP. |
+| **Mid-Morning Snack** | Lactose-free curd (200g) + peanuts (20g handful)      | 300         | Plain lactose-free yogurt safe; peanuts portion-controlled. |
+| **Lunch**         | Basmati rice (150g cooked) + chicken breast (150g) or paneer (100g) stir-fry with bhindi/lauki/parwal (200g) + turmeric/jeera/ginger spices | 600         | Low-gas sabzi; use garlic-infused oil if needed (no actual garlic). |
+| **Afternoon Snack** | Rice cake (2-3) + natural peanut butter (2 tbsp)     | 300         | Simple, filling, gut-safe. |
+| **Dinner**        | White bread toast (2-3 slices) + canned tuna (1 can) or boiled eggs (2-3) + tomato-cucumber salad (safe portions) | 400-500     | Light, easy on gut; avoid onion. |
+| **Optional Evening** | Jeera water or small handful peanuts if hungry       | 100         | See protocol below. |
 
-### Lunch (~650 kcal)
-- 180g rice + 200g sabzi (lauki 100g, bhindi 50g, parwal 50g) + 180g chicken  
-- *Tadka*: Jeera/haldi ghee | *Fiber*: 8g  
+**Total**: ~2100-2200 kcal. Adjust portions in Cronometer for exact tracking.
 
-### Afternoon Snack (~260 kcal)
-- Rice cake + 1.5 tbsp PB + 10 strawberries | *Fiber*: 4g  
+## Jeera Water Protocol (for bloating/gut health)
+Evidence shows cumin aids digestion, reduces gas/bloating.  
+- Boil 1 tsp jeera seeds in 1L water (5-10 min). Strain, sip throughout day.  
+- Or: 1 tsp boiled in 250ml water, drink warm morning/evening.  
+Start slow—great for your low-FODMAP needs.
 
-### Dinner (~350 kcal)
-- 2 white bread + 120g tuna/eggs + 80g salad (cucumber/carrot)  
-- *Dressing*: Oil/lemon/jeera | *Fiber*: 3g  
+## Fiber Ramp & Hemorrhoid Hacks
+- Gradually increase fiber (aim 25-30g/day) from oats, rice, safe veggies to avoid flare-ups.  
+- Magnesium: Include spinach, peanuts; consider 200-300mg citrate supplement nightly (softens stools, evidence-based relief—check with doctor).  
+- Sitz baths: 10-15 min warm water 2-3x/day. Stay hydrated (3-4L water).
 
-### Evening (~140 kcal, Opt)
-- Casein shake or 10g pumpkin seeds | *Fiber*: 2g  
+**Tracking Recommendation**: Use free app Cronometer (gold standard for micronutrients/FODMAPs). Log everything—weigh food initially for accuracy.
 
-**Total Fiber**: 25-30g (ramp Week 1: 20g)
+**Tweaks & Motivation**: This is sustainable and flavorful. If bloating persists, rotate veggies. You're building habits for life—consistent execution will get you to 73-75 kg lean. Check in weekly!
 
-## Jeera Water (2x/Day)
-| Post-Meal | Prep | Drink |
-|-----------|------|-------|
-| Lunch/Dinner | Boil 1 tsp jeera in 250ml water 5 min, strain | Sip warm + 5-min walk |
-
-## Veggie Swaps
-| Safe Veggie | Portion | Fiber |
-|-------------|---------|-------|
-| Lauki      | 100g   | +2g  |
-| Bhindi     | 50g    | +1g  |
-| Parwal     | 50g    | Low  |
-| Carrot (cooked) | +30g | +2g  |
-
-## FODMAP Sheet
-| Include | Avoid |
-|---------|-------|
-| Strawberries, rice | Onion/garlic, wheat |
-| Cucumber, peanuts | Cashews, mango |
-
-## Hacks
-- Gas: Halve chia Week 1  
-- Hemorrhoids: Magnesium 200mg HS + sitz bath 2x/day  
-- Track: Journal symptoms; adjust rice ±20g  
-
-## Printing
-- Google Docs: Arial 11, 0.7" margins  
-- Print Staples (Spring Garden) on 120gsm  
-- Laminate Walmart (Mumford)  
-
-GitHub: https://github.com/deepakkumar-data/Roadtrip/wiki/Diet-plan
+Keep pushing—you're on the road to your best self.
