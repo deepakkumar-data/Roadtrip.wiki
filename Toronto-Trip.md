@@ -3,8 +3,6 @@
 **May 6 – 10, 2026**  
 *Fly-in Trip from Halifax • With Kids • Relaxed Pace + Indian Food*
 
-![Toronto Skyline](https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&cs=tinysrgb&w=1260&h=750&dpr=2)
-
 ---
 
 ### **Trip Overview**
@@ -35,13 +33,9 @@
 **🌆 CN Tower**  
 Glass floor + LookOut level – iconic views!
 
-![CN Tower Toronto](https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&cs=tinysrgb&w=1260&h=750&dpr=2)
-
 **1:30 PM – 3:30 PM**  
 **🐟 Ripley's Aquarium of Canada**  
 Sharks, tunnels, touch tanks – perfect for kids.
-
-![Aquarium Tunnel](https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&cs=tinysrgb&w=1260&h=750&dpr=2)
 
 **Lunch (~1 PM)**: **Dil Se**, **Bar Goa**, or **Butter Chicken Factory** (nearby Indian)
 
@@ -49,14 +43,12 @@ Sharks, tunnels, touch tanks – perfect for kids.
 **🏝️ Toronto Islands (Centre Island)**  
 Ferry ride (~15 min) with beautiful skyline views.
 
-![Toronto Islands](https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&cs=tinysrgb&w=1260&h=750&dpr=2)
+![People enjoying the view at Toronto Islands](https://images.unsplash.com/photo-1517090504586-fde19ea6066f?auto=format&cs=tinysrgb&w=1260&h=750)
 
 **On the Islands**:
 - Centreville Amusement Park (rides, carousel, train)
 - Far Enough Farm (petting zoo)
 - Playgrounds, beaches, bike rentals, picnic spots
-
-![Amusement Park Rides](https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&cs=tinysrgb&w=1260&h=750&dpr=2)
 
 **Return ferry** by 7–8 PM  
 **Dinner**: Downtown Indian restaurant
@@ -72,9 +64,7 @@ Ferry ride (~15 min) with beautiful skyline views.
 **🦒 African Lion Safari**  
 Drive-through with lions, giraffes, rhinos, zebras!
 
-![Giraffes Safari](https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&cs=tinysrgb&w=1260&h=750&dpr=2)
-
-![Zebras at Safari](https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&cs=tinysrgb&w=1260&h=750&dpr=2)
+![Giraffe at the safari](https://images.unsplash.com/photo-1688267625655-5474f267c420?auto=format&cs=tinysrgb&w=1260&h=750)
 
 **Lunch**: On-site or packed snacks  
 **3:30 PM** – Drive to Niagara (~1 hr 25 min)  
@@ -93,9 +83,7 @@ Evening: Illuminated Falls walk
 - Journey Behind the Falls
 - Niagara SkyWheel + Clifton Hill fun
 
-![Niagara Falls Boat Tour](https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&cs=tinysrgb&w=1260&h=750&dpr=2)
-
-![Niagara Falls Aerial](https://images.unsplash.com/photo-1580130068420-9c01853559b4?auto=format&cs=tinysrgb&w=1260&h=750&dpr=2)
+![Niagara Falls aerial view](https://plus.unsplash.com/premium_photo-1697730069404-280d3289650f?auto=format&cs=tinysrgb&w=1260&h=750)
 
 **Lunch**: Table Rock or Indian takeout from **Indian Desire**  
 **Dinner**: Kaashi / Virsa / Purplemint Kitchens
