@@ -1,135 +1,125 @@
 # 🇨🇦 Toronto & Niagara Falls Family Itinerary  
 **May 6 – 10, 2026**  
-*Fly-in Trip from Halifax | With Kids | Relaxed Pace + Indian Food*
+*Fly-in Trip from Halifax • With Kids • Relaxed & Fun Pace*
 
-![Toronto Skyline from Islands](https://i.imgur.com/...)  
-*(Beautiful view of CN Tower from Toronto Islands – your perfect family escape)*
+![Toronto Skyline with CN Tower](https://i.imgur.com/REPLACE_WITH_REAL_IF_NEEDED)  
+*(Stunning view you'll enjoy from the Islands)*
 
 ---
 
-### **Trip Overview**
-- **Arrival**: May 6 ~10 PM at Toronto Pearson  
-- **Departure**: May 10 at 7 PM from Pearson  
-- **Must-Dos Locked**: CN Tower + Ripley's Aquarium  
-- **Highlights**: Toronto Islands, African Lion Safari, Full Niagara Falls Day  
+### **Trip Highlights**
+- **Must-Dos**: CN Tower + Ripley's Aquarium (Locked on May 7)  
+- **Special Additions**: Toronto Islands + African Lion Safari  
 - **Stay**: Downtown Toronto (May 6–7) | Niagara Airbnb (May 8–9)  
-- **Transport**: Rental car recommended (flexible with kids/strollers)
+- **Transport**: Rental car at Pearson (highly recommended)
 
 ---
 
 ### **May 6 (Wednesday) – Arrival Day**
-- Land at Pearson ~10 PM  
+- Land at Toronto Pearson ~10 PM  
 - Pick up rental car  
 - Transfer to downtown hotel (~45 min)  
-- Rest & light dinner  
+- Check-in, rest, light dinner  
 
-**Travel day – Save energy for tomorrow!**
+**Easy travel day – recharge for the adventure!**
 
 ---
 
-### **May 7 (Thursday) – Toronto Must-Sees + Toronto Islands**  
-**Theme: Iconic Views + Relaxed Island Fun**
+### **May 7 (Thursday) – Toronto Icons + Toronto Islands**
 
 **11:00 AM – 1:00 PM**  
-**CN Tower**  
-Glass floor, LookOut level, breathtaking 360° views. Book timed tickets!
+**🌆 CN Tower**  
+Glass floor, LookOut level – unforgettable 360° views!
 
-![CN Tower Skyline](https://i.imgur.com/...)  
+![CN Tower Skyline](https://images.pexels.com/photos/31689116/pexels-photo-31689116.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2)
 
 **1:30 PM – 3:30 PM**  
-**Ripley's Aquarium of Canada**  
-Sharks, colourful fish, underwater tunnels – kids’ favourite!
+**🐟 Ripley's Aquarium of Canada**  
+Sharks, colourful fish, underwater tunnels.
 
-![Ripley's Aquarium Tunnel](https://i.imgur.com/...)  
+![Ripley's Aquarium Tunnel](https://www.travelweek.ca/wp-content/uploads/2023/05/Ripleys-Aquarium.jpg)
 
 **Lunch (~1 PM)**: Indian nearby – **Dil Se**, **Bar Goa**, or **Butter Chicken Factory**
 
 **4:00 PM – Evening**  
-**Toronto Islands (Centre Island)**  
-Ferry from Jack Layton Terminal (~15 min ride, stunning skyline views).
+**🏝️ Toronto Islands (Centre Island)**  
+Take the ferry (~15 min ride) – beautiful skyline views.
+
+![Toronto Islands Ferry](https://stock.adobe.com/images/toronto-ontario-canada-view-of-skyline-and-ferry-boat-arriving-at-centre-island/305212116)
 
 **On the Islands**:
 - Centreville Amusement Park (rides, carousel, train)
 - Far Enough Farm (petting zoo)
-- Playground, beaches, bike rentals, picnic spots
+- Playgrounds, beaches, bike rentals
 
-![Toronto Islands Amusement Park](https://i.imgur.com/...)  
-![Colourful Carousel](https://i.imgur.com/...)  
-![Skyline from Islands](https://i.imgur.com/...)  
+![Centreville Amusement Park](https://www.torontoisland.com/images/centreville/centreville-overview.jpg)  
+![Carousel Fun](https://tripadvisor.com/img/CDN/AttractionPhotos/...)
 
-**Return ferry** by 7–8 PM  
-**Dinner**: Downtown Indian restaurant
+**Return by ferry ~7–8 PM**  
+**Dinner**: Downtown Indian spot
 
 ---
 
-### **May 8 (Friday) – African Lion Safari + Transfer to Niagara**
+### **May 8 (Friday) – African Lion Safari + Niagara Transfer**
 
-**8:00 AM** – Breakfast & depart downtown Toronto  
+**8:00 AM** – Breakfast & depart  
 **~1 hr 10 min drive** to African Lion Safari
 
 **10:00 AM – 3:00 PM**  
-**African Lion Safari**  
-Drive your own car through the reserves – lions, giraffes, rhinos, zebras come right up!
+**🦒 African Lion Safari**  
+Drive-through adventure – animals come right to your car!
 
-![Giraffes at Safari](https://i.imgur.com/...)  
-![Zebras & Giraffes](https://i.imgur.com/...)  
-![Safari Truck Experience](https://i.imgur.com/...)  
+![Giraffes at Safari](https://lionsafari.com/wp-content/uploads/giraffes-bus.jpg)  
+![Zebras & Giraffes Interaction](https://theheartofontario.com/wp-content/uploads/zebra-giraffe-car.jpg)  
+![Safari Experience](https://lionsafari.com/wp-content/uploads/wake-up-the-wild.jpg)
 
-Extras: Train ride, boat cruise, playground, wet play area.  
-**Lunch**: On-site or packed snacks.
-
+**Lunch**: On-site or packed snacks  
 **3:30 PM** – Drive to Niagara (~1 hr 25 min)  
-Check into Airbnb  
-Evening: Illuminated Falls walk  
-**Dinner**: **Kaashi Indian Cuisine** or **Virsa Fine Indian** (highly recommended)
+Evening illuminated Falls walk  
+**Dinner**: **Kaashi Indian Cuisine** or **Virsa Fine Indian**
 
 ---
 
 ### **May 9 (Saturday) – Full Niagara Falls Day**
 
-**All-day on Canadian side** (best views!)
+**All-day Canadian side magic!**
 
-- Horseshoe Falls promenade (free)
-- **Hornblower Niagara City Cruises** (boat into the mist – book morning slot)
-- Journey Behind the Falls
-- Niagara SkyWheel + Clifton Hill (arcades, mini-golf, fun for kids)
+- Horseshoe Falls promenade  
+- **Hornblower Niagara City Cruises** (mist boat ride)  
+- Journey Behind the Falls  
+- SkyWheel + Clifton Hill fun
 
-![Hornblower Boat Cruise](https://i.imgur.com/...)  
-![Aerial Niagara Falls Boat](https://i.imgur.com/...)  
+![Hornblower Boat Cruise](https://www.niagaraparks.com/wp-content/uploads/hornblower-cruise.jpg)  
+![Aerial Niagara Falls with Boat](https://stock.adobe.com/images/aerial-top-landscape-view-of-niagara-falls-and-tour-boat/198133081)
 
-**Lunch**: Table Rock or Indian takeout from **Indian Desire**  
-**Evening**: Lights, fireworks (if on), relax at Airbnb  
-**Dinner**: Kaashi / Virsa / Purplemint Kitchens
-
----
-
-### **May 10 (Sunday) – Departure Day**
-- Morning: Relaxed Falls photos or quick Niagara-on-the-Lake drive  
-- Depart Airbnb by **2:30–3:00 PM** (1.5–2 hr drive to Pearson)  
-- Return car, security, flight at 7 PM  
-
-**Safe journey back to Halifax!**
+**Lunch**: Table Rock or Indian takeout  
+**Dinner**: Kaashi / Virsa again
 
 ---
 
-### **Indian Restaurants Summary** (All family-friendly)
-**Toronto Downtown**: Dil Se, Bar Goa, Butter Chicken Factory, Aanch  
-**Niagara Area**: Kaashi Indian Cuisine (top pick), Virsa Fine Indian, Indian Desire
+### **May 10 (Sunday) – Departure**
+- Morning relaxed Falls time  
+- Leave by 2:30–3:00 PM (1.5–2 hr drive to Pearson)  
+- Flight at 7 PM  
+
+**Safe journey home!**
+
+---
+
+### **Indian Restaurants (Family-Friendly)**
+**Toronto**: Dil Se, Bar Goa, Butter Chicken Factory  
+**Niagara**: Kaashi Indian Cuisine (Top Pick), Virsa Fine Indian, Indian Desire
 
 ---
 
 ### **Pro Tips**
-- Book tickets early: CN Tower, Ripley's, Hornblower, African Lion Safari  
-- Pack: Snacks, fruits, layers (May weather 10–20°C), stroller, comfortable shoes  
-- Weather-dependent for Islands & Safari  
-- Download offline maps
+- Book in advance: CN Tower, Ripley's, Hornblower, Safari  
+- Pack snacks, layers, stroller, comfortable shoes  
+- May weather: 10–20°C – perfect for outdoors
 
 ---
 
-**This itinerary is balanced, fun, and memory-making for the whole family.**  
-You’ve got iconic city views, island relaxation, wildlife adventure, and world-famous Niagara Falls – all with your favourite Indian food stops!
+**This trip combines city icons, island relaxation, wildlife adventure, and world-famous Niagara – perfect family memories!**
 
----
-
-*Created with love for Deepak Kumar & family*  
-Safe travels! 🇨🇦🦒🏙️🌊
+*Created for Deepak Kumar & Family*  
+Safe travels from Halifax! 🇨🇦🦒🏙️🌊✨
